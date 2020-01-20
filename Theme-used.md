@@ -1,0 +1,1 @@
+The theme used for this application is [SmartAdmin](https://wrapbootstrap.com/theme/smartadmin-responsive-webapp-WB0573SK0). As the user agreement, you might have to buy this theme. Our team is working on using bootstrap4 theme for anyone to use for free. Update will be available by June, 2020.  
